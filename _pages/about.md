@@ -11,11 +11,11 @@ redirect_from:
 Hi! I'm Baotong. I am a third-year Ph.D. student at the [Audio and Information Research Lab](https://labsites.rochester.edu/air/), University of Rochester, NY, USA. I am fortunate to work with Prof. [Zhiyao Duan](https://hajim.rochester.edu/ece/sites/zduan/). 
 I received my B.E. Degree in Automation from Tsinghua University in 2024. I was also a member of the [Tong(General Artificial Intelligence) class](https://tongclass.ac.cn/author/baotong-tian/). 
 
-My research interests are in **controllable** and **deployable** audio intelligence, with the focus on both speech and music. Currently I'm working on streaming speech generation and performance music synthesis. I also have some interest in deep learning theory.
+My research interests are in **controllable** and **deployable** audio intelligence, with the focus on both speech and music. In speech, I’m interested in controllable and streaming speech generation (text-to-speech and voice conversion). In music, I focus on developing tools for musicians and producers (expressive music rendering, playable instrument generation). Currently I'm working on multi-channel music source separation and music mixing. I also have some interest in deep learning theory and optimization.
 
 ## 🔥 News
 - 2026.11: I gave a guest lecture on Multi-channel Source Localization and Separation for ECE 477 (Computer Audition) at the University of Rochester.
-- 2026.11: I gave my very first talk at [Algomus](https://www.algomus.fr/) at Université de Lille titled "From Expressive Rendering to Timbre Cloning: Controllable Neural Instruments for Music Production." [slides](/files/Talk_at_Lille.pdf) Thank Rui Yang and Ziyun Liu for the invitation!
+- 2026.11: I gave my very first talk at [Algomus](https://www.algomus.fr/) at Université de Lille titled "From Expressive Rendering to Timbre Cloning: Controllable Neural Instruments for Music Production." Thank Rui Yang and Ziyun Liu for the invitation! [slides](/files/Talk_at_Lille.pdf) 
 - 2026.11:  I attended [SANE 2026]([https://www.saneworkshop.org/sane2026](https://www.saneworkshop.org/sane2026)/) in Boston, MA and ISMIR 2026, and presented the [VIOLET](https://arxiv.org/abs/2608.07944) paper!
 - 2026.08: I received an author grant for [ISMIR 2026](https://ismir2026.ismir.net/)! Thank you ISMIR! 
 - 2026.07: One paper accepted by [ISMIR 2026](https://ismir2026.ismir.net/)!
