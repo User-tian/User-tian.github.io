@@ -16,7 +16,7 @@ My research interests are in **controllable** and **deployable** audio intellige
 ## 🔥 News
 - 2026.11: I gave a guest lecture on Multi-channel Source Localization and Separation for ECE 477 (Computer Audition) at the University of Rochester.
 - 2026.11: I gave my very first talk at [Algomus](https://www.algomus.fr/) at Université de Lille titled "From Expressive Rendering to Timbre Cloning: Controllable Neural Instruments for Music Production." Thank Rui Yang and Ziyun Liu for the invitation! [slides](/files/Talk_at_Lille.pdf) 
-- 2026.11:  I attended [SANE 2026]([https://www.saneworkshop.org/sane2026](https://www.saneworkshop.org/sane2026)/) in Boston, MA and ISMIR 2026, and presented the [VIOLET](https://arxiv.org/abs/2608.07944) paper!
+- 2026.11:  I attended [SANE 2026]([https://www.saneworkshop.org/sane2026](https://www.saneworkshop.org/sane2026)/) in Boston, MA and ISMIR 2026 in Abu Dhabi, UAE, and presented the [VIOLET](https://arxiv.org/abs/2608.07944) paper!
 - 2026.08: I received an author grant for [ISMIR 2026](https://ismir2026.ismir.net/)! Thank you ISMIR! 
 - 2026.07: One paper accepted by [ISMIR 2026](https://ismir2026.ismir.net/)!
 - 2026.06: The project which I participated as an audio enginner has been published by [UR News Center](https://www.rochester.edu/newscenter/pharyngoceles-throat-condition-custom-neck-brace-707492/)!
